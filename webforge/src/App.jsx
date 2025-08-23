@@ -6,7 +6,7 @@ import Canvas from "../pages/Canvas";
 import Sidebar from "../components/Sidebar";
 
 function App() {
-
+  
   return (
     <>
     <Sidebar />
@@ -15,7 +15,7 @@ function App() {
     <Route path="/" element={<Dashboard />} />
     <Route path="/create" element={<CreateWebsite />} />
     <Route path="/my-websites" element={<MyWebsites />} />
-    <Route path="/canvas" element={<Canvas />} />
+    <Route path="/canvas/:id" element={<Canvas />} />
     </Routes>
     </div>
     </>

@@ -1,8 +1,14 @@
 import React from 'react'
+import ComponentsBar from '../components/ComponentsBar'
+import Website from './Website'
 
 const Canvas = () => {
   return (
-    <div>Canvas</div>
+
+    <div>
+      <Website />
+      <ComponentsBar />
+    </div>
   )
 }
 
