@@ -1,3 +1,4 @@
+import "./index.css"
 import { Routes, Route } from "react-router";
 import Dashboard from "../pages/Dashboard";
 import CreateWebsite from "../pages/CreateWebsite";
